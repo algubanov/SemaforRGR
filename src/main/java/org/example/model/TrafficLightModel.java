@@ -36,7 +36,7 @@ public class TrafficLightModel {
 
         Signal currentSignal = getSignal();
 
-        for (SignalObserver observer : List.copyOf(observers)) {
+        for (SignalObserver observer : observers) {
             observer.setSignal(currentSignal);
         }
     }
